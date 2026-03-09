@@ -1,0 +1,2 @@
+# openclaw-scripts
+my openclaw
